@@ -1,0 +1,67 @@
+li{
+    text-decoration: none;
+    list-style: none;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+nav{
+    background-color: rgb(19, 18, 17);
+}
+
+.sidebar{
+    position: fixed;
+    bottom: 0;
+    right: 5px;
+    color: rgb(22, 21, 21);
+}
+
+.profile-photo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.profile{
+    border-bottom: solid 2px black;
+}
+
+.photo-post{
+    height: 80vh;
+}
+
+.red{
+    color: red;
+}
+
+.black{
+    color: black;
+}
+
+.add{
+    position: fixed;
+    bottom: 5px;
+    background-color: rgba(0, 0, 0, 0.616);
+    color: white;
+    border-radius: 20px;
+}
+
+.new-post{
+    background-color: rgb(228, 228, 228);
+
+    padding: 10px;
+    border-radius: 50%;
+    border: solid 2px black;
+}
+
+.b-custom{
+   background-color: transparent;
+   border: none; 
+   color: coral;
+   text-decoration: none;
+   font-size: x-large;
+
+}
+
+/* .body-custom{background-image: url(/resources/css/media/whatsapp-chat-background-fb34cc4b2hg9lmix.jpg);
+} */
